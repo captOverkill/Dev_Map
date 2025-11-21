@@ -1,0 +1,5 @@
+{
+  "name": "Agricultural Resource Mapper",
+  "description": "An interactive web application for visualizing agricultural resources and planning biomethane projects in Poland. It allows users to analyze livestock and crop data on a map, manage points of interest like suppliers and plants, and assess project suitability with AI-powered insights.",
+  "requestFramePermissions": []
+}
